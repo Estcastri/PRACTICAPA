@@ -1,0 +1,251 @@
+﻿  Camera.cpp
+  Color.cpp
+  Cube.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+  desarrollopa.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Sphere.h(15,19): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244: '=': conversión de '_Rep' a 'long'; posible pérdida de datos
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         with
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         [
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:             _Rep=__int64
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         ]
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\desarrollopa.cpp(16,22): warning C4305: 'inicializando': truncamiento de 'double' a 'GLclampf'
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\desarrollopa.cpp(17,24): warning C4305: 'inicializando': truncamiento de 'double' a 'GLclampf'
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\desarrollopa.cpp(18,23): warning C4305: 'inicializando': truncamiento de 'double' a 'GLclampf'
+  Emitter.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Sphere.h(15,19): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Emitter.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244: '=': conversión de '_Rep' a 'long'; posible pérdida de datos
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         with
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         [
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:             _Rep=__int64
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         ]
+  (compilando archivo de origen "Emitter.cpp")
+  
+  EmmiterConfiguration.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "EmmiterConfiguration.cpp")
+  
+  Game.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Sphere.h(15,19): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244: '=': conversión de '_Rep' a 'long'; posible pérdida de datos
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         with
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         [
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:             _Rep=__int64
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Emitter.h(46,56): warning C4244:         ]
+  (compilando archivo de origen "Game.cpp")
+  
+  Scene.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+  Solid.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+  Sphere.cpp
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Color.h(12,8): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Solid.h(17,21): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\Users\Pc1\Desktop\practica 1\desarrollopa\Sphere.h(15,19): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+  Vector3D.cpp
+  Generando código...
+  LINK : no se encontró C:\Users\Pc1\Desktop\practica 1\x64\Debug\desarrollopa.exe o no lo generó el último vínculo incremental; ejecutando vínculo completo
+  desarrollopa.vcxproj -> C:\Users\Pc1\Desktop\practica 1\x64\Debug\desarrollopa.exe
