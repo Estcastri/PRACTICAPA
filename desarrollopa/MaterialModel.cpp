@@ -8,6 +8,7 @@ void MaterialModel::AddMaterialTriangle(MaterialTriangle triangle)
 
 void MaterialModel::Render()
 {
+    glPushAttrib(GL_LIGHTING_BIT);
     glPushMatrix();
     glTranslatef(GetPosition().GetX(), GetPosition().GetY(), GetPosition().GetZ());
     glColor3f(GetColor().GetRed(), GetColor().GetGreen(), GetColor().GetBlue());
@@ -21,6 +22,7 @@ void MaterialModel::Render()
     }
 
     glPopMatrix();
+    glPopAttrib();  
 }
 
 void MaterialModel::Clear()

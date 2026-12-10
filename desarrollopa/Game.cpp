@@ -1,6 +1,8 @@
 #include "Game.h"
 #include <iostream>
 #include <fstream>
+#include "MaterialModelLoader.h"
+#include "Utils.h"
 
 void Game::Init()
 {
@@ -69,7 +71,7 @@ void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 		cout << "Has pulsado m o M..." << endl;
 		ModelLoader* loader = new ModelLoader();
 		
-		loader->LoadModel("..\\3dModels\\heart.obj");
+		loader->LoadModel(modelPath("Heart.obj"));
 		Model* model = new Model();
 		*model = loader->GetModel();
 		model->SetPosition(Vector3D(0.0, 4.0, 1.0));
@@ -79,7 +81,7 @@ void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 
 		loader->Clear();
 		
-		loader->LoadModel("..\\3dModels\\diamond.obj");
+		loader->LoadModel(modelPath("Diamond.obj"));
 		Model* model2 = new Model();
 		*model2 = loader->GetModel();
 		model2->SetPosition(Vector3D(3.0, 4.0, 1.0));
@@ -89,7 +91,7 @@ void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 
 		loader->Clear();
 
-		loader->LoadModel("..\\3dModels\\SimpleCoin.obj");
+		loader->LoadModel(modelPath("impleCoin.obj"));
 		Model* model3 = new Model();
 		*model3 = loader->GetModel();
 		model3->SetPosition(Vector3D(3.0, 6.0, 1.0));
@@ -138,7 +140,7 @@ void Game::SetBasicScene()
 {
 	Scene* basicScene = new(nothrow) Scene();
 
-	//ejemplos con elementos geométricos
+	//ejemplos con elementos geomï¿½tricos
 	Teapot* teapot = new Teapot();
 	teapot->SetPosition(Vector3D(1, 1, 1));
 	teapot->SetOrientation(Vector3D(30, -60, -10));
@@ -190,7 +192,7 @@ void Game::SetModelsScene()
 	ModelLoader* loader = new ModelLoader();
 
 	Model* star = new Model();
-	loader->LoadModel("..\\3dModels\\star.obj");
+	loader->LoadModel(modelPath("Star.obj"));
 	*star = loader->GetModel();
 	star->SetPosition(Vector3D(1, 1, 1));
 	star->SetOrientation(Vector3D(30, -60, -10));
@@ -201,7 +203,7 @@ void Game::SetModelsScene()
 	loader->Clear();
 
 	Model* bolt = new Model();
-	loader->LoadModel("..\\3dModels\\bolt.obj");
+	loader->LoadModel(modelPath("Bolt.obj"));
 	*bolt = loader->GetModel();
 	bolt->SetPosition(Vector3D(2, 2, 2));
 	bolt->SetOrientation(Vector3D(40, -50, -20));
@@ -212,7 +214,7 @@ void Game::SetModelsScene()
 	loader->Clear();
 
 	Model* gearCoin = new Model();
-	loader->LoadModel("..\\3dModels\\gearCoin.obj");
+	loader->LoadModel(modelPath("GearCoin.obj"));
 	*gearCoin = loader->GetModel();
 	gearCoin->SetPosition(Vector3D(3, 3, 3));
 	gearCoin->SetOrientation(Vector3D(60, -90, 20));
@@ -223,7 +225,7 @@ void Game::SetModelsScene()
 	loader->Clear();
 
 	Model* heart = new Model();
-	loader->LoadModel("..\\3dModels\\heart.obj");
+	loader->LoadModel(modelPath("Heart.obj"));
 	*heart = loader->GetModel();
 	heart->SetPosition(Vector3D(4, 4, 4));
 	heart->SetOrientationSpeed(Vector3D(0, 1, 0));
@@ -232,7 +234,7 @@ void Game::SetModelsScene()
 	loader->Clear();
 
 	Model* diamond = new Model();
-	loader->LoadModel("..\\3dModels\\SmallDiamond.obj");
+	loader->LoadModel(modelPath("SmallDiamond.obj"));
 	*diamond = loader->GetModel();
 	diamond->SetPosition(Vector3D(5, 5, 5));
 	diamond->SetOrientation(Vector3D(80, -10, 30));
@@ -247,6 +249,14 @@ void Game::SetModelsScene()
 	text->SetSpeed(Vector3D(0.0, 0.05, 0.0));
 	modelsScene->AddGameObject(text);
 
+	MaterialModelLoader materialLoader(MODELS_DIR);
+	materialLoader.LoadModel(modelPath("Taxi.obj"));
+	MaterialModel* taxi = new MaterialModel(materialLoader.GetMaterialModel());
+	taxi->SetPosition(Vector3D(7, 1, 2));
+	taxi->SetOrientation(Vector3D(0, 45, 0));
+	taxi->SetOrientationSpeed(Vector3D(0, 1, 0));
+	modelsScene->AddGameObject(taxi);
+
 	this->scenes.push_back(modelsScene);
 	delete loader;
 }
@@ -258,7 +268,7 @@ void Game::SetShipScene()
 	ModelLoader* loader = new ModelLoader();
 
 	Model* ship = new Model();
-	loader->LoadModel("..\\3dModels\\Spaceship4.obj");
+	loader->LoadModel(modelPath("Spaceship4.obj"));
 	*ship = loader->GetModel();
 	ship->SetPosition(Vector3D(shipScene->GetBoundary().GetX() / 2, 0, 0));
 	ship->SetOrientation(Vector3D(10, 180, 0));

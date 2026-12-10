@@ -24,7 +24,7 @@ void MaterialModelLoader::loadMaterials(string fileName)
             {
                 vector<string> lineInfo = split(line);
                 materialName = lineInfo[1];
-                this->materials[materialName] = Material(this->GetModelsFolder());
+                this->materials[materialName] = Material(materialName);
             }
             else
             {
@@ -96,7 +96,7 @@ void MaterialModelLoader::LoadModel(const string& filePath)
 
 MaterialTriangle MaterialModelLoader::parseObjMaterialTriangle(const string& line)
 {
-    Triangle triangle = this->parseObjMaterialTriangle(line);
+    Triangle triangle = this->parseObjLineToTriangle(line);
     MaterialTriangle materialTriangle(triangle);
     return materialTriangle;
 }
