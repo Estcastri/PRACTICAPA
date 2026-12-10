@@ -1,0 +1,17 @@
+# Normalize line endings so Windows (CRLF) and Linux/macOS (LF)
+# don't produce "every line changed" diffs.
+* text=auto
+
+*.cpp text eol=lf
+*.h   text eol=lf
+*.hpp text eol=lf
+*.obj text eol=lf
+*.mtl text eol=lf
+CMakeLists.txt text eol=lf
+*.cmake       text eol=lf
+
+# Binary assets (if you add textures later)
+*.png binary
+*.jpg binary
+*.bmp binary
+*.tga binary

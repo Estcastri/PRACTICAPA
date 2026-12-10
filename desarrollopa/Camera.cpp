@@ -1,0 +1,11 @@
+#include "GLIncludes.h"
+#include "Camera.h"
+
+void Camera::Render()
+{
+	glRotatef(this->GetOrientation().GetX(), 1, 0, 0);
+	glRotatef(this->GetOrientation().GetY(), 0, 1, 0);
+	glRotatef(this->GetOrientation().GetZ(), 0, 0, 1);
+	glTranslatef(-1 * this->GetPosition().GetX(), -1 * this->GetPosition().GetY(), -1 * this->GetPosition().GetZ());
+
+}

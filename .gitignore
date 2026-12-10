@@ -1,0 +1,39 @@
+# ============================================================
+#  WHITELIST .gitignore
+#  Everything is ignored except what we explicitly allow:
+#    - /3dModels/          (all of it)
+#    - /desarrollopa/*.cpp, *.h, *.hpp (the classes)
+#    - /desarrollopa/CMakeLists.txt (shared build file)
+#  So IDE files (Visual Studio .sln/.vcxproj/.vs/x64, CLion
+#  .idea/cmake-build-*, Xcode...) never get in,
+#  whatever IDE or OS each member uses.
+# ============================================================
+
+# 1. Ignore everything in the repo root
+/*
+
+# 2. Allow the repo's own config files
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+# 3. Allow the whole 3dModels folder.
+#    The explicit "**" also overrides a teammate's global gitignore
+#    that ignores *.obj (very common on Visual Studio setups).
+!/3dModels/
+!/3dModels/**
+
+# 4. Allow only the source files of desarrollopa
+!/desarrollopa/
+/desarrollopa/*
+!/desarrollopa/*.cpp
+!/desarrollopa/*.h
+!/desarrollopa/*.hpp
+!/desarrollopa/CMakeLists.txt
+
+# 5. OS junk, even inside allowed folders (must stay last)
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*~
